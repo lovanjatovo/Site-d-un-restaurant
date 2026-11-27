@@ -1,15 +1,5 @@
-/* ==========================================================
-   responsive.css : à charger APRÈS style.css
-   <link rel="stylesheet" href="responsive.css">
-   Ne modifie aucun de tes fichiers : il ne fait que
-   surcharger certaines règles sur tablette et téléphone.
-   ========================================================== */
-
-
-/* ---------- Petits écrans d'ordinateur : le contenu passe à la ligne ---------- */
-
 @media (min-width: 1101px) and (max-width: 1400px) {
-    #main2 {
+    #acceuil1 {
         flex-wrap: wrap;
         justify-content: center;
         gap: 30px;
@@ -17,13 +7,11 @@
 }
 
 
-/* ==========================================================
+/* 
    TABLETTE + TÉLÉPHONE (jusqu'à 1100px)
-   ========================================================== */
+   */
 
 @media (max-width: 1100px) {
-    /* --- Fond : image fixe derrière la page (évite l'image
-           étirée/floue sur une page très haute) --- */
     body {
         background-image: none;
         background-color: #3b3725;
@@ -124,7 +112,7 @@
         font-size: clamp(28px, 5vw, 40px);
     }
     /* --- Bloc principal 2 : tout en colonne, centré --- */
-    #main2 {
+    #acceuil1 {
         flex-direction: column;
         align-items: center;
         justify-content: flex-start;
@@ -261,9 +249,9 @@
 }
 
 
-/* ==========================================================
+/* 
    TÉLÉPHONE (jusqu'à 600px)
-   ========================================================== */
+   */
 
 @media (max-width: 600px) {
     header nav ul li p {
@@ -306,7 +294,7 @@
     #transition i {
         font-size: 24px;
     }
-    #main2 {
+    #acceuil1 {
         padding: 20px 4vw 30px;
     }
     .livraison form {

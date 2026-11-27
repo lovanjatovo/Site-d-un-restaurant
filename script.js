@@ -1,6 +1,6 @@
 // Section vers laquelle on défile (change ce sélecteur si besoin) :
 //   '.templates' -> les cartes de recettes (Milkshakes, Matcha...)
-//   '#main2'     -> toute la section, en commençant par le formulaire
+//   '#acceuil1'     -> toute la section, en commençant par le formulaire
 const CIBLE = '.templates';
 
 const boutonManger = document.querySelector('#manger');
