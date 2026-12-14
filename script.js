@@ -17,3 +17,24 @@ if (boutonManger && cible) {
         });
     });
 }
+document.addEventListener('DOMContentLoaded', () => {
+
+    const menuPlus = document.querySelector('.templates span');
+    const roll = document.querySelector('#rollButton');
+
+    if (roll && menuPlus) {
+        roll.addEventListener('click', () => {
+            menuPlus.classList.toggle('active');
+
+            const isOpened = menuPlus.classList.contains('active');
+
+            roll.classList.toggle('fa-arrow-down', !isOpened);
+            roll.classList.toggle('fa-arrow-up', isOpened);
+            roll.classList.toggle('up', isOpened);
+
+            if (!isOpened) {
+                roll.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+    }
+});
