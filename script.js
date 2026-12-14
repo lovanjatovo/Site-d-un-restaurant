@@ -17,12 +17,16 @@ if (boutonManger && cible) {
         });
     });
 }
+
 document.addEventListener('DOMContentLoaded', () => {
 
-    const menuPlus = document.querySelector('.templates span');
-    const roll = document.querySelector('#rollButton');
+    // Chaque catégorie (section) a son propre bouton et sa propre liste
+    document.querySelectorAll('.templates section').forEach((categorie) => {
+        const menuPlus = categorie.querySelector('span');
+        const roll = categorie.querySelector('.rollButton');
 
-    if (roll && menuPlus) {
+        if (!roll || !menuPlus) return;
+
         roll.addEventListener('click', () => {
             menuPlus.classList.toggle('active');
 
@@ -36,5 +40,5 @@ document.addEventListener('DOMContentLoaded', () => {
                 roll.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
         });
-    }
+    });
 });

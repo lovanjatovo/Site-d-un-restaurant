@@ -1,12 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Luxurious+Roman&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Courgette&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Luxurious+Roman&family=Nothing+You+Could+Do&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     padding: 0;
     margin: 0;
     background-image: url(tacos.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    width: 100% auto;
     background-position: center;
 }
 
@@ -119,7 +130,7 @@ main {
 }
 
 .droite {
-    padding: 4px;
+    padding: 3vh;
     display: flex;
 }
 
@@ -140,7 +151,8 @@ main {
 
 .droite .imgCenter {
     position: relative;
-    right: 50%;
+    right: 70%;
+    max-width: 100%;
     height: 25vh;
     top: 16vh;
 }
@@ -158,11 +170,12 @@ main {
 }
 
 #transition i {
-    font-size: 10vh;
-    padding: 18px;
+    font-size: 6vh;
+    padding: 20px;
     color: #3b3725;
     border: solid 4px #3b3725;
     border-radius: 120px;
+    width: 11.9vh;
 }
 
 #transition ul li .lines {
@@ -183,7 +196,6 @@ main {
     align-items: center;
     grid-area: 20px;
     gap: 20px;
-    width: 100% auto;
 }
 
 .livraison {
@@ -349,25 +361,26 @@ textarea::placeholder {
     border-radius: 25px;
 }
 
-.templates #rollButton {
+.templates .rollButton {
     display: inline-block;
-    width: 14px;
+    width: 5vh;
     aspect-ratio: 1/1;
     padding: 5px;
+    margin: 0 auto;
     border: #3b3725 solid 2px;
     border-radius: 120px;
-    font-size: 1rem;
+    font-size: 1.4rem;
     transition: transform 0.8s ease;
     color: white;
     background-color: #3b3725;
     text-align: center;
 }
 
-#rollButton.up {
+.rollButton.up {
     transform: rotate(360deg);
 }
 
-#rollButton:hover {
+.rollButton:hover {
     cursor: pointer;
 }
 
@@ -466,14 +479,13 @@ h3 {
     font-size: 18px;
     padding: 5px 4px;
     border-top-left-radius: 10px;
-    width: 10vh;
-    height: 2vh;
+    width: 12vh;
+    height: 3.4vh;
     text-align: center;
 }
 
 footer {
     background-color: #3b3725;
-    width: 100% auto;
     padding: 1vh;
     display: flex;
     justify-content: center;
