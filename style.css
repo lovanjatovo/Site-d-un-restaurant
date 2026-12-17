@@ -72,7 +72,7 @@ main {
 }
 
 #acceuil {
-    margin-top: 8vh;
+    margin-top: 5vh;
     display: flex;
     justify-content: center;
     justify-content: space-around;
@@ -162,6 +162,7 @@ main {
     display: flex;
     justify-content: center;
     justify-content: space-evenly;
+    border-top: solid 3px #fc8c24;
 }
 
 #transition ul {
@@ -196,6 +197,7 @@ main {
     align-items: center;
     grid-area: 20px;
     gap: 20px;
+    border-bottom: solid 3px #fc8c24;
 }
 
 .livraison {
@@ -482,6 +484,22 @@ h3 {
     width: 12vh;
     height: 3.4vh;
     text-align: center;
+}
+
+.carte {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2vh;
+    margin: 2vh;
+}
+
+.carte p {
+    display: flex;
+    text-align: center;
+    font-size: 54px;
+    font-family: "Courgette", cursive;
+    color: #fbf5df;
 }
 
 footer {
